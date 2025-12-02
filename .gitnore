@@ -1,0 +1,32 @@
+# Dados
+data/
+*.csv
+*.json
+*.xlsx
+*.xls
+
+# Logs
+logs/
+*.log
+
+# Ambiente Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+env/
+.venv/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Exports temporários
+exports/temp_*
